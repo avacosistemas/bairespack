@@ -24,7 +24,7 @@ define('LARAVEL_START', microtime(true));
 */
 
  require __DIR__.'/../vendor/autoload.php';
-//require __DIR__.'/../bairespack_laravel/vendor/autoload.php';
+//require __DIR__.'/../bairespack/vendor/autoload.php';
 /*
 |--------------------------------------------------------------------------
 | Turn On The Lights
@@ -38,7 +38,7 @@ define('LARAVEL_START', microtime(true));
 */
 
  $app = require_once __DIR__.'/../bootstrap/app.php';
-//$app = require_once __DIR__.'/../bairespack_laravel/bootstrap/app.php';
+//$app = require_once __DIR__.'/../bairespack/bootstrap/app.php';
 
 $app->bind('path.public',function(){
 	return __DIR__;
