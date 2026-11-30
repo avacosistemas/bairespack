@@ -1,0 +1,5 @@
+EN WEB:
+- public --> public_html
+- public/index.php --> cambiar redirecciones y direccitorios.
+- bairespack --> bairespack_laravel de la home del proyecto.
+- .env

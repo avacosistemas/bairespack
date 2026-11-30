@@ -1,0 +1,40 @@
+# Dependencias instaladas localmente
+/vendor/
+/node_modules/
+
+# Configuracion de entorno: versionar un .env.example sin secretos
+.env
+.env.*
+.env-*
+.env_*
+!.env.example
+
+# Laravel: enlaces, caches y secretos locales
+/public/hot
+/public/storage
+/bootstrap/cache/*.php
+/storage/*.key
+/storage/logs/*.log
+/storage/logs/*.log.*
+
+# Pruebas y archivos locales
+.phpunit.result.cache
+/.phpunit.cache/
+/Homestead.json
+/Homestead.yaml
+/error_log
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Respaldos/dumps locales de base de datos
+*.sql
+*.sql.gz
+*.dump
+*.dump.gz
+*.sqlite
+*.sqlite3
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
